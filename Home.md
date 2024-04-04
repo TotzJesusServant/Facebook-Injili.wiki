@@ -1,4 +1,4 @@
-Motto
+**Motto
 Platform yang saling menguatkan iman kepada Tuhan Yesus Kristus Yang Benar.
 
 Baik, berikut adalah daftar semua halaman yang disebutkan sebelumnya beserta deskripsi singkatnya:
