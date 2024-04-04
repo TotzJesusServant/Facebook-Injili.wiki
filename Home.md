@@ -1,3 +1,6 @@
+Motto
+Platform yang saling menguatkan iman kepada Tuhan Yesus Kristus Yang Benar.
+
 Baik, berikut adalah daftar semua halaman yang disebutkan sebelumnya beserta deskripsi singkatnya:
 
 1. **Halaman Beranda (Homepage)**: Memberikan ikhtisar tentang platform, menyajikan konten terbaru, dan fitur-fitur utama yang tersedia.
